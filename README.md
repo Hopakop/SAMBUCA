@@ -1,3 +1,4 @@
+[![Telegram](https://img.shields.io/badge/Telegram-SAMBUCAofficials-2CA5E0?logo=telegram&logoColor=white)](https://t.me/SAMBUCAofficials)
 # 🍸 SAMBUCA
 
 **🌐 Язык / Language:** [🇷🇺 Русский](#-русский) · [🇬🇧 English](#-english) · [🇪🇸 Español](#-español) · [🇩🇪 Deutsch](#-deutsch) · [🇨🇳 中文](#-中文)
@@ -147,3 +148,11 @@ Willkommen bei **SAMBUCA** — einem leistungsstarken, stylischen und unglaublic
 
 **下载。配置。开玩。**
 *用心制作，只为整洁的设置。By Hopakop, 2026.* 🍸
+### 💬 Сообщество
+
+- **Telegram-канал с новостями и релизами:** [@SAMBUCAofficials](https://t.me/SAMBUCAofficials)
+- **GitHub Releases:** [github.com/Hopakop/SAMBUCA/releases](https://github.com/Hopakop/SAMBUCA/releases)
+- ### 💬 Community
+
+- **Telegram news channel:** [@SAMBUCAofficials](https://t.me/SAMBUCAofficials)
+- **GitHub Releases:** [github.com/Hopakop/SAMBUCA/releases](https://github.com/Hopakop/SAMBUCA/releases)
