@@ -11,7 +11,7 @@
 
 Добро пожаловать в **SAMBUCA** — мощный, стильный и невероятно удобный менеджер параметров для современных игр на ПК. 
 
-Мы создали этот проект для того, чтобы раз и навсегда покончить с эпохой ручного редактирования бесконечных `.json` и `.ini` файлов. Хватит гадать, какая настройка даст стабильные 60 FPS, а какая превратит картинку в «мыло» или вызовет вылет. SAMBUCA берет всю рутину на себя, оставляя вам только удовольствие от игры.
+**Важно знать:** этот проект с нуля разработан **одним человеком** (энтузиастом, а не огромной студией). Мы создали его для того, чтобы раз и навсегда покончить с эпохой ручного редактирования бесконечных `.json` и `.ini` файлов. Хватит гадать, какая настройка даст стабильные 60 FPS, а какая превратит картинку в «мыло» или вызовет вылет. SAMBUCA берет всю рутину на себя, оставляя вам только удовольствие от игры.
 
 ### 💡 В чем главная проблема, которую решает SAMBUCA?
 Современные игры, особенно запускаемые через различные слои совместимости, требуют тонкой настройки. Игроки сталкиваются с тремя главными проблемами:
@@ -71,7 +71,8 @@ SAMBUCA умеет сама находить папку с движком (VODKA
 *   **v2.0.0:** Глобальный редизайн, поддержка Linux (через Proton/Wine) и система плагинов.
 
 ### ❤️ Благодарности
-Огромное спасибо сообществу за тесты, фидбек и помощь в поиске багов. Вместе мы делаем запуск игр на ПК лучше.
+Огромное спасибо сообществу за тесты, фидбек и помощь в поиске багов. 
+**Особая гордость:** весь этот проект — от кода и интерфейса до анимации пламени — был полностью спроектирован и написан **одним разработчиком (Korner)** без привлечения команд, бюджетов или сторонних студий. Это чистый энтузиазм и любовь к порядку в настройках. Вместе мы делаем запуск игр на ПК лучше.
 
 **Скачивай. Настраивай. Играй.**
 *Сделано с любовью к порядку в настройках. By Korner, 2026.* 🍸
@@ -85,7 +86,7 @@ SAMBUCA умеет сама находить папку с движком (VODKA
 
 Welcome to **SAMBUCA** — a powerful, stylish, and incredibly convenient parameter manager for modern PC games.
 
-We created this project to put an end to the era of manually editing endless `.json` and `.ini` files. Stop guessing which setting will give you stable 60 FPS and which one will turn the picture into a blurry mess or cause a crash. SAMBUCA takes all the routine off your shoulders, leaving you with nothing but the joy of gaming.
+**Important to know:** this project was built from scratch by **a single person** (an enthusiast, not a huge studio). We created it to put an end to the era of manually editing endless `.json` and `.ini` files. Stop guessing which setting will give you stable 60 FPS and which one will turn the picture into a blurry mess or cause a crash. SAMBUCA takes all the routine off your shoulders, leaving you with nothing but the joy of gaming.
 
 ### 💡 What is the main problem SAMBUCA solves?
 Modern games, especially those launched through various compatibility layers, require fine-tuning. Players face three main problems:
@@ -145,7 +146,8 @@ We are not going to rest on our laurels:
 *   **v2.0.0:** Global redesign, Linux support (via Proton/Wine), and a plugin system.
 
 ### ❤️ Credits
-Huge thanks to the community for testing, feedback, and help in finding bugs. Together we are making PC gaming better.
+Huge thanks to the community for testing, feedback, and help in finding bugs. 
+**Special note:** this entire project — from the code and UI to the flame animations — was fully designed and developed by **a single developer (Korner)**, with no teams, budgets, or external studios involved. Just pure enthusiasm and a love for tidy settings. Together we are making PC gaming better.
 
 **Download. Configure. Play.**
-*Made with love for tidy settings. By Korner, 2026.* 🍸
+*Made with love for tidy settings. By Korner, 2026.* 🍸 
